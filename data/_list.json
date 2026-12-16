@@ -79,6 +79,7 @@
     "adjuntoAdnominal",
     "neutra",
     "rockbottom",
+    "isolation",
     "hardMachine",
     "timeLapse",
     "zodiac",
@@ -97,6 +98,5 @@
     "ascent",
     "coldSweat",
     "promethean",
-    "thinkingSpace",
-    "dryOutCopyable2"
+    "thinkingSpace"
 ]
