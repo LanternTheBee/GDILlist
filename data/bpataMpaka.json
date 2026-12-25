@@ -8,6 +8,11 @@
     "percentToQualify": 100,
     "song": "Igor Kornelyuk - Woland",
     "records": [
+        {
+            "user": "Ado",
+            "link": "https://youtu.be/jYYTy9XLTGk?si=4UxJELcAqqwtX_s5",
+            "percent": 100
+        }
 
     ]
 }
